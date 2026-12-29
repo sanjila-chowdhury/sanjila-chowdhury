@@ -8,7 +8,7 @@
 - 💡 Interested in building AI solutions for real-world problems, from data preprocessing to model evaluation
 - 🔭 Working on **SignGlove**, a smart glove that recognises sign language gestures using machine learning
 - 🌱 Currently learning **Deep Learning, Computer Vision and IoT**
-- 📫 Reach me: **sanjilashahanChowdhury@gmail.com**
+- 📫 Reach me: **sanjilashahanchowdhury@gmail.com**
 
 ## 🛠️ Tech stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
