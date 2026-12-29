@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Sanjila Chowdhury</h1>
 <p align="center">CSE student · Major in AI/ML · IoT</p>
+
 ## 🙋‍♀️ About me
+
 - 🎓 Studying **Computer Science and Engineering** at **Daffodil International University**
 - 🤖 Majoring in **Artificial Intelligence and Machine Learning**
 - 💡 Interested in building AI solutions for real-world problems, from data preprocessing to model evaluation
